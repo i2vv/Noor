@@ -1,6 +1,6 @@
 {
-  "lock": false,
-  "lockMessage": "",
+  "lock": true,
+  "lockMessage": "بعدين",
   "minVersion": 0,
   "updateUrl": "https://t.me/devtonx",
   "updateMessage": "",
