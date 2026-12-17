@@ -4,5 +4,6 @@
   "minVersion": 0,
   "updateUrl": "https://t.me/devtonx",
   "updateMessage": "",
-  "banner": ""
+  "banner": "",
+  "statsEndpoint": "https://script.google.com/macros/s/AKfycbxvl90gU_VIhnpdr54h6yjOoAqv9TnkntQsM9eaoVl7FSxmxMjR2ISh9BLR5etAEZb36w/exec"
 }
